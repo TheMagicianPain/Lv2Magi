@@ -68,6 +68,12 @@ body {
   );
 }
 
+.section {
+  padding: clamp(44px, 7vw, 80px) 20px;
+  text-align: center;
+  border-top: 1px solid #25403e;
+}
+
 /* TYPOGRAPHY */
 
 h1, h2, h3 {
@@ -222,6 +228,36 @@ h3 {
   outline-offset: 5px;
 }
 
+/* BENEFITS */
+
+.benefits {
+  list-style: none;
+  max-width: 680px;
+  padding: 0;
+  margin: 30px auto 0;
+  text-align: left;
+}
+
+.benefits li {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding: 16px 0;
+  border-bottom: 1px solid #25403e;
+  color: #c0cfca;
+  font-size: clamp(16px, 2vw, 19px);
+}
+
+.benefits li:last-child {
+  border-bottom: 0;
+}
+
+.benefits li::before {
+  content: "✦";
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
 /* FULL SESSION RECORDINGS */
 
 .proof {
@@ -237,6 +273,16 @@ h3 {
 
 .proof .video {
   margin: auto;
+}
+
+/* FINAL DISCOVERY CALL */
+
+.final-call {
+  background: radial-gradient(
+    ellipse at 50% 50%,
+    #0d948823,
+    transparent 70%
+  );
 }
 
 /* MOBILE */
@@ -297,8 +343,7 @@ h3 {
     </h1>
 
     <p class="lead">
-      The more unmistakably yourself you become,
-      the less interchangeable you become.
+      more influence. more money. more security. more fulfillment.
     </p>
 
     <div class="video">
@@ -318,7 +363,7 @@ h3 {
       type="button"
       id="reveal"
       aria-label="Continue to discovery call"
-      aria-controls="discovery"
+      aria-controls="details"
       aria-expanded="false">
 
       <span aria-hidden="true">↓</span>
@@ -327,99 +372,166 @@ h3 {
 
   </section>
 
-  <!-- DISCOVERY CALL -->
+  <!-- CONTENT REVEALED BY ARROW -->
 
-  <section
-    class="screen"
-    id="discovery"
-    aria-label="Discovery call"
-    hidden>
+  <div id="details" hidden>
 
-    <h2>
-      Meet your <span class="accent">next evolution.</span>
-    </h2>
+    <!-- YOUR NEXT EVOLUTION -->
 
-    <p class="lead">
-      Speak with me personally about your creative ambitions
-      and how we can use hypnosis to help you embody your next identity.
-    </p>
+    <section
+      class="screen"
+      id="discovery"
+      aria-label="Discovery call">
 
-    <a
-      class="cta"
-      id="book"
-      href="https://calendly.com/naturopathpain/i-am-method-discovery-call">
+      <h2>
+        Your <span class="accent">next evolution.</span>
+      </h2>
 
-      Book a Discovery Call
+      <p class="lead">
+        Whether you want to overcome a specific creative
+        barrier or completely reinvent your identity,
+        our work begins with your subconscious mind.
+      </p>
 
-    </a>
+      <p class="lead">
+        Through personalized hypnosis, we work toward
+        the transformation you envision.
+      </p>
 
-    <p class="micro">
-      Private consultation with Harold The Magi
-    </p>
+      <a
+        class="cta"
+        id="book"
+        href="https://calendly.com/naturopathpain/i-am-method-discovery-call">
 
-  </section>
+        Book a Discovery Call
 
-  <!-- FULL SESSION RECORDINGS -->
+      </a>
 
-  <section
-    id="proof"
-    class="proof"
-    aria-labelledby="proof-heading"
-    hidden>
+      <p class="micro">
+        Speak directly with Harold The Magi.
+      </p>
 
-    <h2 id="proof-heading">
-      Witness the <span class="accent">transformation.</span>
-    </h2>
+    </section>
 
-    <p class="lead">
-      Watch the full sessions featured in the presentation.
-    </p>
+    <!-- CREATIVE TRANSFORMATION -->
 
-    <article
-      class="session"
-      id="broke-session"
+    <section
+      class="section"
+      aria-labelledby="benefits-heading">
+
+      <h2 id="benefits-heading">
+        What becomes <span class="accent">possible?</span>
+      </h2>
+
+      <ul class="benefits">
+
+        <li>
+          Fearlessly embody your creative identity.
+        </li>
+
+        <li>
+          Reinvent yourself without being confined by your past.
+        </li>
+
+        <li>
+          Create work that is unmistakably yours.
+        </li>
+
+        <li>
+          Attract an audience that resonates with your individuality.
+        </li>
+
+      </ul>
+
+    </section>
+
+    <!-- FULL SESSION RECORDINGS -->
+
+    <section
+      id="proof"
+      class="proof"
+      aria-labelledby="proof-heading"
       hidden>
 
-      <h3>
-        Broke Hollywood — Creative Identity &amp; Confidence
-      </h3>
+      <h2 id="proof-heading">
+        Witness the <span class="accent">transformation.</span>
+      </h2>
 
-      <div class="video"></div>
+      <p class="lead">
+        Watch real hypnosis sessions with creative professionals.
+      </p>
 
-    </article>
+      <article
+        class="session"
+        id="broke-session"
+        hidden>
 
-    <article
-      class="session"
-      id="bones-session"
-      hidden>
+        <h3>
+          Broke Hollywood — Creative Identity &amp; Confidence
+        </h3>
 
-      <h3>
-        Bones — Changing an Unwanted Habit
-      </h3>
+        <div class="video"></div>
 
-      <div class="video"></div>
+      </article>
 
-    </article>
+      <article
+        class="session"
+        id="bones-session"
+        hidden>
 
-    <a
-      class="cta"
-      href="https://calendly.com/naturopathpain/i-am-method-discovery-call">
+        <h3>
+          Bones — Changing an Unwanted Habit
+        </h3>
 
-      Book a Discovery Call
+        <div class="video"></div>
 
-    </a>
+      </article>
 
-  </section>
+    </section>
+
+    <!-- FINAL DISCOVERY CALL -->
+
+    <section
+      class="section final-call"
+      aria-labelledby="final-heading">
+
+      <h2 id="final-heading">
+        Let's talk about <span class="accent">your future.</span>
+      </h2>
+
+      <p class="lead">
+        During your private discovery call, we'll explore
+        your ambitions, what's holding you back,
+        and how hypnosis can be applied to your unique
+        circumstances.
+      </p>
+
+      <a
+        class="cta"
+        href="https://calendly.com/naturopathpain/i-am-method-discovery-call">
+
+        Book a Discovery Call
+
+      </a>
+
+      <p class="micro">
+        Speak directly with Harold The Magi.
+      </p>
+
+    </section>
+
+  </div>
 
 </main>
 
 <script>
 const arrow = document.getElementById("reveal");
+const details = document.getElementById("details");
 const discovery = document.getElementById("discovery");
 const book = document.getElementById("book");
 
 // Add the full-session YouTube video IDs here.
-// Missing recordings are automatically hidden.
+// Missing recordings remain hidden.
 
 const sessionVideos = {
   "broke-session": "",
@@ -450,8 +562,10 @@ for (const [sectionId, videoId] of Object.entries(sessionVideos)) {
   hasSessions = true;
 }
 
+// Reveal the rest of the landing page.
+
 arrow.addEventListener("click", () => {
-  discovery.hidden = false;
+  details.hidden = false;
   proof.hidden = !hasSessions;
   arrow.setAttribute("aria-expanded", "true");
   book.focus({ preventScroll: true });
